@@ -1,0 +1,6 @@
+Pour intégrer SDL3 (dans dossier piano-sdl):
+    git clone https://github.com/libsdl-org/SDL.git vendored/SDL
+    cmake -S . -B build
+
+Pour compiler : 
+    cmake --build build
